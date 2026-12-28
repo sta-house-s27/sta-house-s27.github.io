@@ -70,7 +70,7 @@
     "href": "syllabus/syllabus-policies.html#regrade-requests",
     "title": "Policies",
     "section": "Regrade requests",
-    "text": "Regrade requests\nIf you receive a graded assignment back, and you believe that some part of it was graded incorrectly, you may dispute the grade by emailing Dr. Zito, who is the sole reviewer of these. Note the following:\n\nYou have one week after you receive a grade to submit a regrade request;\nYou should submit separate regrade requests for each question you wish to dispute, not a single catch-all request;\nRequests will be considered if there was an error in the grade calculation or if a correct answer was mistakenly marked as incorrect;\nRequests to dispute the number of points deducted for an incorrect response will not be considered;\nNo grades will be changed after the final class period has been occurred on Monday, April 20.",
+    "text": "Regrade requests\nIf you receive a graded assignment back, and you believe that some part of it was graded incorrectly, you may dispute the grade by emailing Dr. Zito, who is the sole reviewer of these. Note the following:\n\nYou have one week after you receive a grade to submit a regrade request;\nYou should submit separate regrade requests for each question you wish to dispute, not a single catch-all request;\nRequests will be considered if there was an error in the grade calculation or if a correct answer was mistakenly marked as incorrect;\nRequests to dispute the number of points deducted for an incorrect response will not be considered;\nNo grades will be changed after the final class period has been occurred on Monday, April 19.",
     "crumbs": [
       "Syllabus",
       "Policies"
@@ -114,7 +114,7 @@
     "href": "syllabus/syllabus-materials.html",
     "title": "Course materials",
     "section": "",
-    "text": "You are not required to purchase a textbook for this class. Who do we think we are?\nIn the PREPARE column of the course schedule, we will note which papers are reading for next class.\nNote that here is the signup sheet for the papers we will read each week.",
+    "text": "You are not required to purchase a textbook for this class. Who do we think we are?\nIn the PREPARE column of the course schedule, we will note which papers are reading for next class.\nNote that here is the signup sheet for the student-led discussion sections.",
     "crumbs": [
       "Syllabus",
       "Materials"
@@ -125,7 +125,7 @@
     "href": "syllabus/syllabus-materials.html#textbooks",
     "title": "Course materials",
     "section": "",
-    "text": "You are not required to purchase a textbook for this class. Who do we think we are?\nIn the PREPARE column of the course schedule, we will note which papers are reading for next class.\nNote that here is the signup sheet for the papers we will read each week.",
+    "text": "You are not required to purchase a textbook for this class. Who do we think we are?\nIn the PREPARE column of the course schedule, we will note which papers are reading for next class.\nNote that here is the signup sheet for the student-led discussion sections.",
     "crumbs": [
       "Syllabus",
       "Materials"
@@ -136,7 +136,7 @@
     "href": "syllabus/syllabus-materials.html#technology",
     "title": "Course materials",
     "section": "Technology",
-    "text": "Technology\nTech will be used in most classes. In general, you will need access to a device with internet so that you can use the following:\n\nThis course page that you are on right now;\nR/RStudio via the Duke Container Manager;\nCanvas, through which you can access…\n\nGradescope;\nEd Discussion;\n\nZoom (e.g. for remote office hours).\n\nIf access to technology becomes a concern for you during the semester, contact the instructors immediately to discuss options.",
+    "text": "Technology\nTechnology use will be limited during class time to encourage active discussion and participation. However, you will need access to a device with internet so that you can use the following:\n\nThis course page that you are on right now;\nCanvas\nZoom (e.g. for remote office hours).\n\nIf access to technology becomes a concern for you during the semester, contact the instructors immediately to discuss options.",
     "crumbs": [
       "Syllabus",
       "Materials"
@@ -180,7 +180,7 @@
     "href": "syllabus/syllabus-assignments.html#midterm-paper-25",
     "title": "Assignments and grading",
     "section": "Midterm Paper (25%)",
-    "text": "Midterm Paper (25%)\nBy that point in the semester, we’ve reviewed many fundamental concepts and models in statistics. Although we still have more to cover, it’s important to reflect on and analyze some statistics on your own, and a write-up will help us accomplish this.\nThe prompt: Please describe the basic mechanics of a statistical method we have encountered so far, including a simple explanation of the method, various indicators for the method, and when it should be used. Then, examine the use of the method in a published research paper that we have not seen in class. This should entail an overview of the article (just enough for us to get our head around the idea and variables), why the method was used, and how it supports the article’s conclusion.\nRequirements:\n\n650 word minimum.\nMLA formatted citations.\nDue beginning of class Week 8 7:00PM 3/2",
+    "text": "Midterm Paper (25%)\nAt this point in the semester, we’ve reviewed many fundamental concepts and models in statistics. Although we still have more to cover, it’s important to reflect on and analyze some statistics on your own, and a write-up will help us accomplish this.\nPaper: Sport and longevity: an observational study of international athletes\nPrompt: Write a referee report evaluating a paper’s use of statistics, as if you were a peer reviewer assessing it for a journal. You may either use the above paper, or choose a different peer-reviewed scientific paper that we have not seen in class and that you are not leading your discussion on.\n\n\n\n\n\n\nNoteHow to Write a Referee Report\n\n\n\nWe recommend the following structure: Harvard/Passalacqua guidelines for how to write a referee report\n(Disregard the page count recommendations though)\n\n\nRequirements:\n\n650 word minimum.\nMLA formatted citations.\nDue beginning of class Week 8 7:00PM 3/1",
     "crumbs": [
       "Syllabus",
       "Assignments and grading"
@@ -191,7 +191,7 @@
     "href": "syllabus/syllabus-assignments.html#final-project-45",
     "title": "Assignments and grading",
     "section": "Final Project (45%)",
-    "text": "Final Project (45%)\n\nFinal Project Prompt\nThroughout the semester, you’ll have been exposed to many different methods and models used in research. However, the most important part is being able to apply those skills to a new area and show their similarities and differences in different contexts.\nFor this final project, please write a 1000-word (max) paper and create a 5-10 minute presentation with the following:\n\nPlease describe the basic mechanics of a statistical method/model we have encountered so far, including a simple mathematical explanation of the method, various indicators for the method, and when it should be used. The method chosen must be different from the method used in the midterm paper.\nThen, examine the use of the method/model in a published research paper that we have not seen in class. This should entail a quick overview of the article’s idea and variables, why the method was used, and how it supports the article’s conclusion.\nApply this statistical method/model to a new dataset of your own choosing that we have not seen in class, or replicate some statistical methods being used if the dataset in the article chosen is publicly available. Analyze the data and the results.\n\n\n\n\n\n\n\nNotePresentations\n\n\n\nThere will be two weeks dedicated for presentations. A signup will be sent out after the midterm assignment is due.",
+    "text": "Final Project (45%)\n\nFinal Project Prompt\nThroughout the semester, you’ll be exposed to many different methods and models used in research. However, the most important part is being able to understand how others use (or misuse them) in real research.\nFor the last half of the semester 3/15 - 4/19, students will sign up to lead their own journal-club style discussions on a specific statistical topic. This will be done in pairs. This will require several statistical papers, discussion questions, and an optional mini-lecture.\nThere are no limitations to what kind of paper is chosen – feel free to branch out and explore ideas we haven’t touched on or complex topics that are difficult to understand. However, the paper should be able to spark discussion/debate and should relate to your topic.\nPrepare 5-10 potential discussion questions, as well as your own “answers” to guide the class. Post your papers and discussion questions in the designated Canvas discussion one week before your discussion section by the previous Monday at 11:59 PM, so others will have time to review the material and read the paper.\nAdditionally, if you feel that it is necessary to do preliminary research on the topic in case your classmates have questions, or you’d like to provide a brief overview of a subject, that is an option. If you choose to explain a topic during class, you must make minimal use of electronic materials.\nDuring the actual discussion section, you are not expected to ask all the questions, and feel free to come up with questions or discussion points that you have not prepared during the section. These discussion sections will aim to be 45-60 minutes long, so prepare enough content for the time allotted! Our first half of the course should serve as a guide for what a discussion would look like.\n\n\n\n\n\n\nNotePresentations\n\n\n\nSign up to lead a discussion section here!",
     "crumbs": [
       "Syllabus",
       "Assignments and grading"
@@ -235,7 +235,7 @@
     "href": "syllabus/syllabus-overview.html#meetings",
     "title": "Course overview",
     "section": "Meetings",
-    "text": "Meetings\n\n\n\n\n\n\n\n\n\nMeeting\nLocation\nTime\nStaff\n\n\n\n\nLectures\nOld Chem 101\nMondays 7:00 PM - 8:30 PM\nLiane, Cooper, and sometimes Dr. Zito",
+    "text": "Meetings\n\n\n\n\n\n\n\n\n\nMeeting\nLocation\nTime\nStaff\n\n\n\n\nLectures\nOld Chem 123\nMondays 7:00 PM - 8:30 PM\nLiane, Cooper, and sometimes Dr. Zito",
     "crumbs": [
       "Syllabus",
       "Overview"
