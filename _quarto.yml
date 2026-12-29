@@ -3,8 +3,8 @@ project:
 
 website:
   page-navigation: true
-  title: "STA HOUSE Spring 2026"
-  description: "Homepage for Statistical Methods in Research at Duke University, Spring 2026."
+  title: "STA HOUSE Spring 2027"
+  description: "Homepage for Statistical Methods in Research at Duke University, Spring 2027."
   site-url: "https://sta-house-s27.github.io/"
 
   open-graph: true
@@ -45,10 +45,15 @@ website:
             text: University resources
           - href: index.qmd
             text: Schedule
+      - section: "Lectures"
+        contents:
+          - href: lectures/lectures-lecture1.qmd
+            text: Lecture 1
+        
             
   page-footer:
     right: 'This page is built with [Quarto](https://quarto.org/).'
-    left: "&copy; Copyright 2025 Liane Ma, Cooper Ruffing, John Zito"
+    left: "&copy; Copyright 2027 Liane Ma, Cooper Ruffing, John Zito"
     background: "#FFFB71"
 
 format: 
