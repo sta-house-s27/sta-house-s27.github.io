@@ -47,7 +47,7 @@ website:
             text: Schedule
       - section: "Lectures"
         contents:
-          - href: lectures/lecture1.qmd
+          - href: lectures/lecture-1.qmd
             text: Lecture 1
         
             
